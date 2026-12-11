@@ -6,3 +6,4 @@ files:
     translation: /frontend/src/assets/i18n/%locale_with_underscore%.json
   - source: /data/static/i18n/en.json
     translation: /data/static/i18n/%locale_with_underscore%.json
+    #aoweijfaowjefoiaewf
