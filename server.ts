@@ -16,7 +16,7 @@ import express from 'express'
 import colors from 'colors/safe'
 import serveIndex from 'serve-index'
 import bodyParser from 'body-parser'
-// @ts-expect-error FIXME due to non-existing type definitions for finale-rest
+
 import * as finale from 'finale-rest'
 import compression from 'compression'
 // @ts-expect-error FIXME due to non-existing type definitions for express-robots-txt
